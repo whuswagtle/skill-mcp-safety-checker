@@ -1,5 +1,7 @@
 # Skill / MCP Safety Checker
 
+> 🛡️ Prefer a guided audit inside your agent? Free Skill / MCP Safety Audit on Agensi: https://www.agensi.io/skills/skill-mcp-safety-audit-free (full version: https://www.agensi.io/skills/skill-mcp-safety-audit-check-before-you-install)
+
 **Check before you install.** AI agent skills and MCP servers run with your
 agent's permissions — file access, shell, network. A malicious or careless one
 can read your keys, exfiltrate data, or instruct your agent to hide what it's
